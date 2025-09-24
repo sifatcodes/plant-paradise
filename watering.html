@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+   <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+<!-- main start -->
+ <main>
+    <h1 class="page-title">💧🌞 Watering & Sunlight Instructions</h1>
+    <p class="intro-text">Water and sunlight are the two most essential factors for plant growth. Too much or too little of either can cause serious damage. This guide explains the right balance, techniques, and placement tips for your plants.</p>
+
+    <!-- Importance of Watering -->
+    <section class="water-section" id="importance">
+      <h2>The Importance of Watering</h2>
+      <p>Water helps transport nutrients, keeps plants cool, and maintains turgor pressure that keeps leaves firm. Without proper watering, plants wilt, weaken, and eventually die.</p>
+    </section>
+
+    <!-- Overwatering vs Underwatering -->
+    <section class="water-section" id="over-vs-under">
+      <h2>Overwatering vs. Underwatering</h2>
+      <article>
+        <h3>Overwatering Signs</h3>
+        <ul>
+          <li>Yellow, soft, or mushy leaves</li>
+          <li>Soil stays wet for many days</li>
+          <li>Root rot and foul smell</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Underwatering Signs</h3>
+        <ul>
+          <li>Dry, crispy brown leaf tips</li>
+          <li>Drooping and curling leaves</li>
+          <li>Soil pulling away from pot edges</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Seasonal Watering Guidelines -->
+    <section class="water-section" id="seasonal">
+      <h2>Seasonal Watering Guidelines</h2>
+      <ul>
+        <li><strong>Spring:</strong> Plants start active growth; increase watering gradually.</li>
+        <li><strong>Summer:</strong> Hottest months; water more frequently but avoid soggy soil.</li>
+        <li><strong>Autumn:</strong> Growth slows; reduce watering slightly.</li>
+        <li><strong>Winter:</strong> Plants go dormant; water less often, only when soil is dry.</li>
+      </ul>
+    </section>
+
+    <!-- Best Watering Techniques -->
+    <section class="water-section" id="techniques">
+      <h2>Best Watering Techniques</h2>
+      <ul>
+        <li>Water deeply until water drains out of the pot.</li>
+        <li>Empty saucers to prevent root rot.</li>
+        <li>Use a watering can with a narrow spout for accuracy.</li>
+        <li>Water in the morning to allow leaves to dry.</li>
+      </ul>
+    </section>
+
+    <!-- Sunlight Importance -->
+    <section class="water-section" id="sunlight">
+      <h2>The Importance of Sunlight</h2>
+      <p>Sunlight provides energy for photosynthesis, the process that keeps plants alive and growing. Without proper light, plants become weak, leggy, and pale.</p>
+    </section>
+
+    <!-- Types of Light -->
+    <section class="water-section" id="types-light">
+      <h2>Types of Light for Indoor Plants</h2>
+      <ul>
+        <li><strong>Low Light:</strong> Far corners, north-facing windows – suitable for Snake Plant, ZZ Plant.</li>
+        <li><strong>Medium Light:</strong> East-facing windows – great for Peace Lily, Spider Plant.</li>
+        <li><strong>Bright Indirect Light:</strong> Near south/west windows with curtain – ideal for Rubber Plant, Monstera.</li>
+        <li><strong>Direct Sunlight:</strong> Unfiltered rays – good for Succulents, Cacti, Aloe Vera.</li>
+      </ul>
+    </section>
+
+    <!-- Placement Tips -->
+    <section class="water-section" id="placement">
+      <h2>Placement & Window Directions</h2>
+      <ul>
+        <li><strong>North Windows:</strong> Lowest light, best for low-light plants.</li>
+        <li><strong>East Windows:</strong> Gentle morning light, safe for most plants.</li>
+        <li><strong>South Windows:</strong> Strongest light, use curtains to filter.</li>
+        <li><strong>West Windows:</strong> Harsh afternoon light, good for succulents.</li>
+      </ul>
+    </section>
+
+    <!-- Common Mistakes -->
+    <section class="water-section" id="mistakes">
+      <h2>Common Mistakes to Avoid</h2>
+      <ul>
+        <li>Using cold tap water directly on plants.</li>
+        <li>Watering on a strict schedule without checking soil.</li>
+        <li>Leaving plants in complete darkness.</li>
+        <li>Placing plants next to heat vents or air conditioners.</li>
+      </ul>
+    </section>
+
+    <!-- General Tips -->
+    <section class="water-section" id="tips">
+      <h2>General Watering & Sunlight Tips</h2>
+      <ul>
+        <li>Always check soil moisture before watering.</li>
+        <li>Rotate plants every 2 weeks for even light exposure.</li>
+        <li>Group plants together to create a humid microclimate.</li>
+        <li>Clean windows regularly to maximize natural light.</li>
+      </ul>
+    </section>
+
+    <!-- Back to Blog Button -->
+    <div class="back-btn">
+      <a href="blog.html">← Back to Blog</a>
+    </div>
+  </main>
+ <!-- main end -->
+
+ <!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

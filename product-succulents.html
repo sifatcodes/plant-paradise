@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+
+<!-- main start -->
+<main>
+
+  <!-- Succulent Plant Filters -->
+  <section class="product-filters-section">
+    <div class="container filters-container">
+      <h1>Succulents</h1>
+      <div class="filter-buttons">
+        <a href="product-all.html" class="filter-btn">All</a>
+        <a href="product-indoor.html" class="filter-btn">Indoor</a>
+        <a href="product-outdoor.html" class="filter-btn">Outdoor</a>
+        <a href="product-bonsai.html" class="filter-btn">Bonsai</a>
+        <a href="product-succulents.html" class="filter-btn active">Succulents</a>
+        <a href="product-airpurifying.html" class="filter-btn">Air Purifying</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Succulent Product Grid -->
+  <section class="product-grid container">
+
+    <!-- Echeveria Variants -->
+    <article class="product-card succulent echeveria">
+      <img src="img/Echeveria-Rosette.jpg" alt="Echeveria Rosette">
+      <div class="product-info">
+        <h3>Echeveria Rosette</h3>
+        <p class="price">$12</p>
+        <p>Rosette-shaped succulent, ideal for desk and small pots.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <article class="product-card succulent echeveria">
+      <img src="img/Echeveria-Blue.webp" alt="Echeveria Blue">
+      <div class="product-info">
+        <h3>Echeveria Blue</h3>
+        <p class="price">$14</p>
+        <p>Blue-toned rosette succulent, perfect for indoor decoration.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <!-- Aloe Variants -->
+    <article class="product-card succulent aloe">
+      <img src="img/Aloe-Succulent.jpg" alt="Aloe Succulent Small">
+      <div class="product-info">
+        <h3>Aloe Succulent Small</h3>
+        <p class="price">$10</p>
+        <p>Mini Aloe variant, easy to grow indoors.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <article class="product-card succulent aloe">
+      <img src="img/Aloe-Succulent-Large.webp" alt="Aloe Succulent Large">
+      <div class="product-info">
+        <h3>Aloe Succulent Large</h3>
+        <p class="price">$18</p>
+        <p>Larger Aloe succulent, perfect for tables or living room corners.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <!-- Haworthia Variants -->
+    <article class="product-card succulent haworthia">
+      <img src="img/Haworthia.jpg" alt="Haworthia">
+      <div class="product-info">
+        <h3>Haworthia</h3>
+        <p class="price">$12</p>
+        <p>Small rosette succulent, perfect for planters or terrariums.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <article class="product-card succulent haworthia">
+      <img src="img/Haworthia-Zebra.jpg" alt="Haworthia Zebra">
+      <div class="product-info">
+        <h3>Haworthia Zebra</h3>
+        <p class="price">$14</p>
+        <p>Striped succulent, visually appealing and easy care.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <!-- Sedum Variants -->
+    <article class="product-card succulent sedum">
+      <img src="img/Sedum.webp" alt="Sedum">
+      <div class="product-info">
+        <h3>Sedum</h3>
+        <p class="price">$11</p>
+        <p>Trailing succulent, great for hanging pots or garden edges.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+    <article class="product-card succulent sedum">
+      <img src="img/Sedum-Gold.jpg" alt="Sedum Gold">
+      <div class="product-info">
+        <h3>Sedum Gold</h3>
+        <p class="price">$13</p>
+        <p>Gold-tinted succulent, ideal for colorful indoor displays.</p>
+        <button class="wishlist-btn">Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+      </div>
+    </article>
+
+  </section>
+
+</main>
+
+<!-- main end -->
+
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+<!-- main start -->
+<main>
+    <h1 class="page-title">🌱 How to Care for Indoor Plants</h1>
+    <p class="intro-text">Indoor plants not only beautify your home but also improve air quality and bring a calming atmosphere. However, they require proper care to stay healthy and thrive indoors. This guide covers everything you need to know about caring for your indoor plants.</p>
+
+    <!-- Choosing the Right Plants -->
+    <section class="care-section" id="choosing">
+      <h2>Choosing the Right Indoor Plants</h2>
+      <p>Not all plants are suitable for indoor environments. Some thrive in low light, while others need bright indirect sunlight. Choosing the right plant for your space is the first step toward successful indoor gardening.</p>
+      <ul>
+        <li><strong>Low Light:</strong> Snake Plant, ZZ Plant, Pothos</li>
+        <li><strong>Bright Indirect Light:</strong> Peace Lily, Spider Plant, Rubber Plant</li>
+        <li><strong>Sun-Loving:</strong> Aloe Vera, Jade Plant, Cacti</li>
+      </ul>
+    </section>
+
+    <!-- Potting and Soil -->
+    <section class="care-section" id="soil">
+      <h2>Potting and Soil Requirements</h2>
+      <p>The type of soil and pot you use directly affects plant health. Indoor plants usually prefer well-draining soil.</p>
+      <ul>
+        <li>Use pots with drainage holes.</li>
+        <li>Choose soil mix designed for indoor plants.</li>
+        <li>Add perlite or sand for better drainage.</li>
+      </ul>
+    </section>
+
+    <!-- Watering -->
+    <section class="care-section" id="watering">
+      <h2>Watering Indoor Plants</h2>
+      <p>Overwatering is the most common reason indoor plants die. Each plant has different water requirements, but here are some general tips:</p>
+      <ul>
+        <li>Check the top 1-2 inches of soil before watering.</li>
+        <li>Use room temperature water.</li>
+        <li>Reduce watering during winter months.</li>
+      </ul>
+    </section>
+
+    <!-- Sunlight and Placement -->
+    <section class="care-section" id="sunlight">
+      <h2>Sunlight and Placement</h2>
+      <p>Indoor plants need the right amount of sunlight to thrive. Observe your plant’s leaves for signs of too much or too little light.</p>
+      <ul>
+        <li><strong>Too Little Light:</strong> Yellowing leaves, slow growth.</li>
+        <li><strong>Too Much Light:</strong> Brown or scorched leaf edges.</li>
+        <li>Rotate plants every few weeks for even growth.</li>
+      </ul>
+    </section>
+
+    <!-- Fertilizing -->
+    <section class="care-section" id="fertilizer">
+      <h2>Fertilizing Indoor Plants</h2>
+      <p>Plants in pots need nutrients replenished regularly since soil nutrients get used up over time.</p>
+      <ul>
+        <li>Use balanced liquid fertilizer every 4-6 weeks in growing season.</li>
+        <li>Reduce or stop feeding during winter.</li>
+        <li>Always water plants before applying fertilizer to avoid root burn.</li>
+      </ul>
+    </section>
+
+    <!-- Common Problems -->
+    <section class="care-section" id="problems">
+      <h2>Common Indoor Plant Problems</h2>
+      <p>Indoor plants can face problems such as pests, overwatering, and nutrient deficiency. Here are some quick fixes:</p>
+      <ul>
+        <li><strong>Yellow Leaves:</strong> Overwatering or poor drainage.</li>
+        <li><strong>Brown Tips:</strong> Low humidity or too much fertilizer.</li>
+        <li><strong>Drooping:</strong> Underwatering or sudden temperature changes.</li>
+      </ul>
+    </section>
+
+    <!-- General Care Tips -->
+    <section class="care-section" id="general-tips">
+      <h2>General Tips for Healthy Indoor Plants</h2>
+      <ul>
+        <li>Wipe dust from leaves to allow proper photosynthesis.</li>
+        <li>Group plants together to increase humidity.</li>
+        <li>Repot plants every 1-2 years when they outgrow their pots.</li>
+        <li>Keep plants away from direct heat sources like radiators.</li>
+      </ul>
+    </section>
+
+    <!-- Back to Blog Button -->
+    <div class="back-btn">
+      <a href="blog.html">← Back to Blog</a>
+    </div>
+  </main>
+<!-- main end -->
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

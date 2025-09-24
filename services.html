@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+   <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+<!-- main part start -->
+<main>
+
+  <!-- Hero Section -->
+  <section class="services-hero-section">
+    <div class="container hero-container">
+      <h1>Explore Our Green Services</h1>
+      <p>We bring the beauty of plants to your home, office, and special occasions with care and style.</p>
+    </div>
+  </section>
+
+  <!-- Services Grid Container -->
+  <section class="services-grid container">
+
+    <!-- Service 1: Delivery -->
+    <article class="service-card service-delivery">
+      <img src="img/delivery.webp" alt="Plant delivery service">
+      <div class="service-info">
+        <h2>Plant Delivery</h2>
+        <p>Fresh, healthy plants delivered to your doorstep safely and on time. Eco-friendly packaging ensures plants arrive intact.</p>
+        <ul>
+          <li>Same-day delivery available</li>
+          <li>Real-time tracking</li>
+          <li>Eco-conscious packaging</li>
+        </ul>
+        <a href="contact.html#delivery" class="btn">Request Delivery</a>
+      </div>
+    </article>
+
+    <!-- Service 2: Subscription -->
+    <article class="service-card service-subscription">
+      <img src="img/subscription.webp" alt="Monthly plant subscription box">
+      <div class="service-info">
+        <h2>Monthly Plant Subscriptions</h2>
+        <p>Receive a new plant every month. Perfect for gifts or adding greenery to your space regularly.</p>
+        <div class="plans">
+          <div class="plan plan-starter">
+            <h3>Starter</h3>
+            <p class="price">$12 / month</p>
+            <p>1 small plant + care guide</p>
+          </div>
+          <div class="plan plan-greenthumb featured">
+            <h3>Green Thumb</h3>
+            <p class="price">$24 / month</p>
+            <p>Medium plant + fertilizer pack</p>
+          </div>
+          <div class="plan plan-collector">
+            <h3>Collector</h3>
+            <p class="price">$45 / month</p>
+            <p>Rare plant + premium care kit</p>
+          </div>
+        </div>
+        <a href="contact.html#subscription" class="btn">Start Subscription</a>
+      </div>
+    </article>
+
+    <!-- Service 3: Gift Wrapping -->
+    <article class="service-card service-wrapping">
+      <img src="img/wrapping.webp" alt="Gift wrapping plants">
+      <div class="service-info">
+        <h2>Gift Wrapping</h2>
+        <p>Make your plant gifts extra special with our eco-friendly wrapping and personalized note cards.</p>
+        <ul>
+          <li>Eco-friendly wrapping paper</li>
+          <li>Premium gift boxes</li>
+          <li>Custom message cards</li>
+        </ul>
+        <a href="contact.html#gift" class="btn">Order Wrapping</a>
+      </div>
+    </article>
+
+    <!-- Service 4: Decoration -->
+    <article class="service-card service-decoration">
+      <img src="img/decoration.webp" alt="Office decorated with plants">
+      <div class="service-info">
+        <h2>Home & Office Decoration</h2>
+        <p>We design spaces with greenery for aesthetic appeal and fresh atmosphere. Consultation, installation, and maintenance included.</p>
+        <ul>
+          <li>Custom design consultation</li>
+          <li>Professional installation</li>
+          <li>Ongoing maintenance</li>
+        </ul>
+        <a href="contact.html#decoration" class="btn">Book Consultation</a>
+      </div>
+    </article>
+
+    <!-- Service 5: Plant Doctor -->
+    <article class="service-card service-doctor">
+      <img src="img/plant-doctor.webp" alt="Plant consultation service">
+      <div class="service-info">
+        <h2>Plant Doctor Consultation</h2>
+        <p>Our plant experts help diagnose issues, provide solutions, and guide you to keep your plants healthy and thriving.</p>
+        <ul>
+          <li>Pest & disease treatment</li>
+          <li>Soil and watering guidance</li>
+          <li>Follow-up support</li>
+        </ul>
+        <a href="contact.html#plantdoctor" class="btn">Book Appointment</a>
+      </div>
+    </article>
+
+  </section>
+
+</main>
+
+ <!-- main part end -->
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

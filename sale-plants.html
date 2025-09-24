@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+ <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+
+<!-- main part start -->
+<main>
+  <!-- Sale Banner -->
+  <section class="sale-banner">
+    <h1>🌿 Seasonal Sale - 30% OFF 🌿</h1>
+    <p>Hurry! Grab these plants while the offer lasts.</p>
+  </section>
+
+  <!-- Sale Products Grid -->
+  <section class="sale-products">
+    <div class="product-grid">
+
+      <!-- 1. Aloe Vera -->
+      <article class="product-card">
+        <img src="img/Aloe-Vera.jpg" alt="Aloe Vera - 30% OFF">
+        <h3>Aloe Vera</h3>
+        <p class="price"><span class="original">$15</span> <span class="discounted">$10.50</span></p>
+        <p>Medicinal plant with many healing properties.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 2. Snake Plant -->
+      <article class="product-card">
+        <img src="img/Snake-Plant.webp" alt="Snake Plant - 30% OFF">
+        <h3>Snake Plant</h3>
+        <p class="price"><span class="original">$20</span> <span class="discounted">$14.00</span></p>
+        <p>Air-purifying indoor plant for healthy living.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level medium">Care: Medium</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 3. Bonsai Tree -->
+      <article class="product-card">
+        <img src="img/Bonsai-Treee.jpg" alt="Bonsai Tree - 30% OFF">
+        <h3>Bonsai Tree</h3>
+        <p class="price"><span class="original">$45</span> <span class="discounted">$31.50</span></p>
+        <p>A stunning miniature tree for elegant spaces.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level hard">Care: Hard</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 4. Fiddle Leaf Fig -->
+      <article class="product-card">
+        <img src="img/Fiddle-Leaf-Fig.webp" alt="Fiddle Leaf Fig - 30% OFF">
+        <h3>Fiddle Leaf Fig</h3>
+        <p class="price"><span class="original">$60</span> <span class="discounted">$42.00</span></p>
+        <p>Popular indoor plant with large glossy leaves.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level medium">Care: Medium</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 5. Peace Lily -->
+      <article class="product-card">
+        <img src="img/Peace-Lily.webp" alt="Peace Lily - 30% OFF">
+        <h3>Peace Lily</h3>
+        <p class="price"><span class="original">$25</span> <span class="discounted">$17.50</span></p>
+        <p>Beautiful flowering indoor plant that purifies air.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 6. ZZ Plant -->
+      <article class="product-card">
+        <img src="img/ZZ-Plant.webp" alt="ZZ Plant - 30% OFF">
+        <h3>ZZ Plant</h3>
+        <p class="price"><span class="original">$35</span> <span class="discounted">$24.50</span></p>
+        <p>Low-maintenance indoor plant with glossy leaves.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 7. Orchid -->
+      <article class="product-card">
+        <img src="img/Orchid.webp" alt="Orchid - 30% OFF">
+        <h3>Orchid</h3>
+        <p class="price"><span class="original">$40</span> <span class="discounted">$28.00</span></p>
+        <p>Exotic flowering plant for a touch of elegance.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level medium">Care: Medium</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 8. Succulent Variety -->
+      <article class="product-card">
+        <img src="img/Succulent-Variety.pjpeg" alt="Succulent Variety - 30% OFF">
+        <h3>Succulent Variety</h3>
+        <p class="price"><span class="original">$18</span> <span class="discounted">$12.60</span></p>
+        <p>Set of assorted small succulents for decoration.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level easy">Care: Easy</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 9. Herbs Set -->
+      <article class="product-card">
+        <img src="img/Herbs-Set.webp" alt="Herbs Set - 30% OFF">
+        <h3>Herbs Set</h3>
+        <p class="price"><span class="original">$30</span> <span class="discounted">$21.00</span></p>
+        <p>Indoor medicinal and culinary herbs set.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level medium">Care: Medium</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+      <!-- 10. Monstera Deliciosa -->
+      <article class="product-card">
+        <img src="img/Monstera-Deliciosa.webp" alt="Monstera Deliciosa - 30% OFF">
+        <h3>Monstera Deliciosa</h3>
+        <p class="price"><span class="original">$55</span> <span class="discounted">$38.50</span></p>
+        <p>Iconic tropical plant with large split leaves.</p>
+        <button>Add to Wishlist</button>
+        <span class="care-level medium">Care: Medium</span>
+        <div class="product-countdown">
+          Offer ends in: <span class="days">00</span> Days <span class="hours">00</span> Hours 
+          <span class="minutes">00</span> Minutes <span class="seconds">00</span> Seconds
+        </div>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<!-- main part end -->
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

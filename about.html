@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+     <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+
+<!-- main part start -->
+ <main>
+  <!-- Shop Story -->
+  <section class="shop-story">
+    <h1>About Plant Paradise</h1>
+    <p>
+      Plant Paradise was founded with a single goal: to bring the beauty and serenity 
+      of nature into everyday lives. Since our establishment, we have dedicated ourselves 
+      to sourcing the highest quality plants, from vibrant indoor greenery to exotic outdoor 
+      species, carefully curated to suit every home and office environment. Our passion is 
+      rooted in a belief that plants are more than just decor – they are companions that 
+      uplift mood, purify air, and create a calming atmosphere.
+    </p>
+    <p>
+      Over the years, Plant Paradise has grown from a small local shop into a trusted online 
+      destination for plant lovers. Our team combines expertise in horticulture with a deep 
+      love for greenery, ensuring that each plant is nurtured and delivered to you in perfect 
+      condition. We strive to create a seamless experience for our customers, offering guidance, 
+      care tips, and personalized recommendations to help your plants thrive.
+    </p>
+  </section>
+
+  <!-- Team Members -->
+  <section class="team">
+    <h2 class="meet">Meet Our Team</h2>
+    <div class="team-grid">
+      <article class="team-member">
+        <img src="img/Emily-Johnson.jpg" alt="Emily Johnson">
+        <h3>Emily Johnson</h3>
+        <p>Founder & CEO</p>
+      </article>
+      <article class="team-member">
+        <img src="img/David-Smith.jpg" alt="David Smith">
+        <h3>David Smith</h3>
+        <p>Head Gardener</p>
+      </article>
+      <article class="team-member">
+        <img src="img/Anna-Lee.webp" alt="Anna Lee">
+        <h3>Anna Lee</h3>
+        <p>Plant Care Specialist</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Vision -->
+  <section class="vision">
+    <h2>Our Vision</h2>
+    <p>
+      At Plant Paradise, our vision is to cultivate a world where greenery is an integral 
+      part of every living space. We aspire to inspire communities to embrace sustainable 
+      and healthy lifestyles through the presence of plants. By promoting plant ownership 
+      and horticultural education, we envision a future where homes, offices, and public 
+      spaces flourish with natural beauty, enhancing well-being and environmental harmony.
+    </p>
+  </section>
+
+  <!-- Mission -->
+  <section class="mission">
+    <h2>Our Mission</h2>
+    <p>
+      Our mission is to provide exceptional quality plants and accessories to plant enthusiasts 
+      everywhere, coupled with expert guidance and customer support. We are committed to 
+      helping individuals and businesses create green environments that are both beautiful 
+      and sustainable. Through careful sourcing, personalized care advice, and eco-conscious 
+      practices, we aim to make plant ownership accessible, enjoyable, and rewarding for all.
+    </p>
+  </section>
+
+  <!-- Eco-Friendly Promise -->
+  <section class="eco-promise">
+    <h2>Our Eco-Friendly Promise</h2>
+    <p>
+      Plant Paradise is deeply committed to sustainability and environmental stewardship. 
+      We prioritize eco-friendly packaging solutions that minimize waste, source our plants 
+      from responsible growers who follow ethical and sustainable practices, and actively 
+      encourage our customers to adopt green habits. From recyclable pots and biodegradable 
+      materials to energy-efficient delivery methods, every step we take reflects our promise 
+      to protect the planet. Our goal is to foster a greener, healthier world, one plant at a time.
+    </p>
+    <p>
+      By choosing Plant Paradise, you join us in promoting environmental consciousness, 
+      supporting biodiversity, and nurturing spaces that are both beautiful and eco-responsible. 
+      Together, we can create a community where nature thrives alongside human life.
+    </p>
+  </section>
+
+  <!-- Location Map -->
+  <section class="location">
+    <h2>Visit Our Store</h2>
+    <a href="https://maps.app.goo.gl/7c3BWaTecrURqFXw8">
+      <img src="img/plant-paradise.jpg" alt="Store Location Map">
+    </a>
+  </section>
+</main>
+
+ <!-- main part end -->
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

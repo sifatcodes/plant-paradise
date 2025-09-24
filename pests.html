@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+     <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+<!-- main start -->
+ <main>
+    <h1 class="page-title">🐞 Common Plant Pests & Natural Solutions</h1>
+    <p class="intro-text">Plant pests can damage leaves, roots, and flowers, leading to weak growth or even plant death. This guide covers the most common pests, their symptoms, and safe, eco-friendly solutions to protect your plants.</p>
+
+    <!-- Aphids -->
+    <section class="pest" id="aphids">
+      <h2>Aphids</h2>
+      <img src="img/aphids.jpg" alt="Aphids on leaf" class="pest-img">
+      <article>
+        <h3>Description</h3>
+        <p>Aphids are tiny, soft-bodied insects that suck sap from plants, causing stunted growth and curled leaves.</p>
+      </article>
+      <article>
+        <h3>Symptoms</h3>
+        <ul>
+          <li>Sticky honeydew on leaves</li>
+          <li>Yellowing and curling of new leaves</li>
+          <li>Presence of ants (attracted to honeydew)</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Solutions</h3>
+        <ul>
+          <li>Spray neem oil once a week.</li>
+          <li>Use insecticidal soap or diluted dish soap.</li>
+          <li>Introduce natural predators like ladybugs.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Mealybugs -->
+    <section class="pest" id="mealybugs">
+      <h2>Mealybugs</h2>
+      <img src="img/mealybugs.jpg" alt="Mealybugs on stem" class="pest-img">
+      <article>
+        <h3>Description</h3>
+        <p>Mealybugs are white, cotton-like pests that cluster on stems and leaf joints, weakening the plant.</p>
+      </article>
+      <article>
+        <h3>Symptoms</h3>
+        <ul>
+          <li>White cottony masses on stems and leaves</li>
+          <li>Sticky residue and sooty mold</li>
+          <li>Yellow, weak leaves</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Solutions</h3>
+        <ul>
+          <li>Dab with cotton dipped in rubbing alcohol.</li>
+          <li>Spray neem oil or soap solution weekly.</li>
+          <li>Prune heavily infested parts.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Spider Mites -->
+    <section class="pest" id="spidermites">
+      <h2>Spider Mites</h2>
+      <img src="img/spider-mites.webp" alt="Spider mites under leaf" class="pest-img">
+      <article>
+        <h3>Description</h3>
+        <p>Spider mites are tiny red/yellow pests that live under leaves and cause webbing and yellow spots.</p>
+      </article>
+      <article>
+        <h3>Symptoms</h3>
+        <ul>
+          <li>Fine webbing on leaves</li>
+          <li>Yellow/brown speckled leaves</li>
+          <li>Dry, brittle foliage</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Solutions</h3>
+        <ul>
+          <li>Increase humidity around plants.</li>
+          <li>Spray leaves with water to knock them off.</li>
+          <li>Use neem oil or miticide sprays.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Whiteflies -->
+    <section class="pest" id="whiteflies">
+      <h2>Whiteflies</h2>
+      <img src="img/whiteflies.jpg" alt="Whiteflies on leaf" class="pest-img">
+      <article>
+        <h3>Description</h3>
+        <p>Whiteflies are tiny winged insects that suck sap from leaves and weaken the plant.</p>
+      </article>
+      <article>
+        <h3>Symptoms</h3>
+        <ul>
+          <li>Small white insects flying when plant is shaken</li>
+          <li>Yellowing and leaf drop</li>
+          <li>Sticky honeydew leading to mold</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Solutions</h3>
+        <ul>
+          <li>Use yellow sticky traps.</li>
+          <li>Spray neem oil or insecticidal soap.</li>
+          <li>Introduce predatory insects like lacewings.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Scale Insects -->
+    <section class="pest" id="scale">
+      <h2>Scale Insects</h2>
+      <img src="img/scale.jpg" alt="Scale insects on stem" class="pest-img">
+      <article>
+        <h3>Description</h3>
+        <p>Scale insects look like small bumps on stems and leaves, sucking sap from plants.</p>
+      </article>
+      <article>
+        <h3>Symptoms</h3>
+        <ul>
+          <li>Hard, shell-like bumps on stems</li>
+          <li>Yellow leaves and poor growth</li>
+          <li>Honeydew and sooty mold</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Solutions</h3>
+        <ul>
+          <li>Scrape off scales with a soft brush.</li>
+          <li>Spray with neem oil or horticultural oil.</li>
+          <li>Introduce beneficial insects like parasitic wasps.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Back to Blog Button -->
+    <div class="back-btn">
+      <a href="blog.html">← Back to Blog</a>
+    </div>
+  </main>
+ <!-- main end -->
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>

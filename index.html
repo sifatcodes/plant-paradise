@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="Css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <!-- nav start -->
+ <!-- Navbar Start -->
+<nav class="bg-base-100 shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-16 items-center relative">
+      
+      <!-- Logo + Shop Name -->
+      <a href="index.html" class="flex items-center gap-2">
+        <img src="img/logo.png" class="w-20 h-16" alt="leaf">
+        <span class="font-bold text-lg whitespace-nowrap">PLANT PARADISE</span>
+      </a>
+
+      <!-- Desktop Menu -->
+      <div class="hidden lg:flex space-x-6 text-lg">
+        <a href="index.html" class="hover:text-green-600">Home</a>
+        <a href="about.html" class="hover:text-green-600">About</a>
+        <a href="product.html" class="hover:text-green-600">Product</a>
+        <a href="services.html" class="hover:text-green-600">Services</a>
+        <a href="blog.html" class="hover:text-green-600">Blog</a>
+        <a href="contact.html" class="hover:text-green-600">Contact</a>
+      </div>
+
+      <!-- Mobile Hamburger (only below lg) -->
+      <button id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Fullscreen Menu -->
+  <div id="mobile-menu" class="lg:hidden fixed inset-0 bg-white z-50 transform -translate-x-full transition-transform duration-300 flex flex-col items-center justify-center space-y-8 text-2xl">
+    
+    <!-- Close Button -->
+    <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+      <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Mobile Menu Links -->
+    <a href="index.html" class="hover:text-green-600 mobile-link">Home</a>
+    <a href="about.html" class="hover:text-green-600 mobile-link">About</a>
+    <a href="product.html" class="hover:text-green-600 mobile-link">Product</a>
+    <a href="services.html" class="hover:text-green-600 mobile-link">Services</a>
+    <a href="blog.html" class="hover:text-green-600 mobile-link">Blog</a>
+    <a href="contact.html" class="hover:text-green-600 mobile-link">Contact</a>
+  </div>
+</nav>
+
+<!-- nav end -->
+
+<!-- main body start-->
+<main>
+  <!-- Hero / Welcome Banner -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Plant Paradise</h1>
+      <p>Bringing life and greenery to your home & office spaces</p>
+    </div>
+  </section>
+
+  <!-- Featured Categories -->
+  <section class="categories">
+    <h2>Featured Categories</h2>
+    <div class="category-grid">
+      <article class="category-card">
+        <img src="img/indoor.jpg" alt="Indoor Plants">
+        <h3>Indoor Plants</h3>
+      </article>
+      <article class="category-card">
+        <img src="img/outdoor.jpg" alt="Outdoor Plants">
+        <h3>Outdoor Plants</h3>
+      </article>
+      <article class="category-card">
+        <img src="img/flowering.webp" alt="Flowering Plants">
+        <h3>Flowering Plants</h3>
+      </article>
+      <article class="category-card">
+        <img src="img/medicinal.webp" alt="Medicinal Plants">
+        <h3>Medicinal Plants</h3>
+      </article>
+    </div>
+  </section>
+
+  <!-- Modern Seasonal Sale Promotion -->
+  <!-- Seasonal Sale Promotion -->
+<section class="sale-promo">
+  <h2>🌿 Seasonal Sale 🌿</h2>
+  <p>Get up to <strong>30% OFF</strong> on selected plants this season!</p>
+  <div class="countdown-timer">
+    Offer ends in: 
+    <span class="days">00</span> Days 
+    <span class="hours">00</span> Hours 
+    <span class="minutes">00</span> Minutes 
+    <span class="seconds">00</span> Seconds
+  </div>
+  <a href="sale-plants.html" class="view-sale-btn">View Sale Plants</a>
+</section>
+
+
+  <!-- Shop Introduction -->
+  <section class="shop-intro">
+    <h2>About Plant Paradise</h2>
+    <p>
+      Plant Paradise was founded with the mission to bring the beauty and tranquility 
+      of nature into homes and workplaces. We carefully select each plant, ensuring 
+      it is healthy, vibrant, and ready to thrive in your space. From indoor greenery 
+      to exotic outdoor species, our curated collection caters to all plant enthusiasts.
+    </p>
+    <p>
+      Over the years, we have grown from a small local shop into a trusted online 
+      plant destination. Our team of horticultural experts is always available to 
+      provide guidance and tips, helping you nurture your plants for years of joy 
+      and natural beauty.
+    </p>
+  </section>
+
+  <!-- Customer Reviews Carousel -->
+  <section class="reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="review-carousel">
+      <article class="review">
+        <img src="img/Sarah-J.avif" alt="Sarah J.">
+        <p>"The plants arrived fresh and healthy! Highly recommend."</p>
+        <h4>- Sarah J.</h4>
+      </article>
+      <article class="review">
+        <img src="img/Mark-W.jpg" alt="Mark W.">
+        <p>"Excellent service and the delivery was super quick!"</p>
+        <h4>- Mark W.</h4>
+      </article>
+      <article class="review">
+        <img src="img/Priya-K.jpg" alt="Priya K.">
+        <p>"I love my new indoor plants. My home feels so lively now!"</p>
+        <h4>- Priya K.</h4>
+      </article>
+    </div>
+  </section>
+</main>
+
+
+ <!-- main body close -->
+
+<!-- footer start -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content grid-rows-2 p-10">
+  <nav>
+    <h6 class="footer-title null">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Company</h6>
+    <a href="about.html" class="link link-hover">About us</a>
+    <a href="contact.html" class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Social</h6>
+    <a href="https://www.x.com/" class="link link-hover">Twitter</a>
+    <a href="https://www.instagram.com/" class="link link-hover">Instagram</a>
+    <a href="https://www.facebook.com/" class="link link-hover">Facebook</a>
+    <a href="https://www.github.com/" class="link link-hover">GitHub</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Explore</h6>
+    <a class="link link-hover">Features</a>
+    <a class="link link-hover">Enterprise</a>
+    <a class="link link-hover">Security</a>
+    <a class="link link-hover">Pricing</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title null">Apps</h6>
+    <a class="link link-hover">Mac</a>
+    <a class="link link-hover">Windows</a>
+    <a class="link link-hover">iPhone</a>
+    <a class="link link-hover">Android</a>
+  </nav>
+</footer>
+<!-- footer end -->
+   <script src="Js/script.js"></script>
+</body>
+</html>
